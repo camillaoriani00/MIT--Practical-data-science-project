@@ -1,0 +1,16 @@
+#Jupyter checkpoints
+**/.ipynb_checkpoints/
+
+#Notebook layout files
+*.ipynb.layout
+
+#Data (don't show)
+data/
+
+#Temporary files
+*.tmp
+*.log
+
+#Python cache
+__pycache__/
+*.pyc
